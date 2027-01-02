@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:get/route_manager.dart';
-import 'package:my_first_app/note_skin.dart';
+import 'package:my_first_app/home_page.dart';
+
 void main(){
-  runApp(const MyApp()); //Application
+    runApp(const MyApp()); //Application
 }
 
 class MyApp extends StatelessWidget {
@@ -10,9 +10,9 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return GetMaterialApp(
-      home:NoteSkin(),
-      debugShowCheckedModeBanner: false,
+    return const MaterialApp(
+        home: HomePage(),
+        debugShowCheckedModeBanner: false,
     );
   }
 }
